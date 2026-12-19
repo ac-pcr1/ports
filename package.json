@@ -1,0 +1,10 @@
+{
+  "name": "ports",
+  "version": "0.1.0",
+  "description": "See what holds a TCP port, free it, or find the next free one. No dependencies.",
+  "type": "module",
+  "bin": { "ports": "ports.mjs" },
+  "files": ["ports.mjs"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}
